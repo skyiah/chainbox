@@ -1,0 +1,7 @@
+disease
+pest
+weed
+fruit
+livestock
+healthy_leaf
+background

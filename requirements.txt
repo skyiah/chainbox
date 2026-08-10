@@ -1,0 +1,26 @@
+# Core
+numpy>=1.24.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Hailo Runtime (install according to Hailo documentation for your platform)
+# hailort  # Official HailoRT Python package - install via Hailo installer
+
+# Camera (Raspberry Pi)
+picamera2>=0.3.12
+
+# Modbus RTU
+pymodbus>=3.5.0
+pyserial>=3.5
+
+# LoRa (choose one based on your module)
+# For SX126x / SX127x based modules:
+pyserial>=3.5
+
+# Utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+
+# Optional but recommended
+# asyncio support is built-in with Python 3.11+
