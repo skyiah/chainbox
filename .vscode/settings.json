@@ -1,0 +1,12 @@
+{
+    "dotnetAcquisitionExtension.enablePreview": false,
+    "dotnetAcquisitionExtension.enable": false,
+    "workbench.colorCustomizations": {
+        "scrollbarSlider.background": "#999",
+        "scrollbarSlider.hoverBackground": "#bbb",
+        "scrollbarSlider.activeBackground": "#ddd"
+    },
+    "editor.lineNumbers": "off",
+    "editor.stickyScroll.enabled": false,
+    "breadcrumbs.enabled": false
+}

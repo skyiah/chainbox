@@ -1,1 +1,0 @@
-# Agricultural Vision Edge Node package

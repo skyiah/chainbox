@@ -1,0 +1,19 @@
+[Unit]
+Description=ChainSee Sensing Box
+
+[Service]
+EnvironmentFile=/etc/environment
+Type=simple
+WorkingDirectory=/home/ubuntu
+ExecStart=/usr/bin/dotnet /home/ubuntu/lib/ChainSee.dll
+Restart=always
+RestartSec=10
+KillSignal=SIGINT
+SyslogIdentifier=chainsee
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
+
+
