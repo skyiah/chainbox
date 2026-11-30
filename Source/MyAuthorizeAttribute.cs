@@ -1,7 +1,7 @@
 ﻿using System;
 using ChainFX.Web;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// To implement principal authorization of access to the target resources.

@@ -5,7 +5,7 @@ using ChainFX.Web;
 using static ChainFX.Web.Modal;
 using static ChainFX.Data.Storage;
 
-namespace ChainSee;
+namespace ChainBox;
 
 public abstract class LexVarWork : WebWork
 {

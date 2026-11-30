@@ -1,6 +1,6 @@
 using System;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// Zigbee end-device adapter skeleton.

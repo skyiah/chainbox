@@ -3,7 +3,7 @@ using System.Threading.Tasks;
 using ChainFX;
 using ChainFX.Web;
 
-namespace ChainSee;
+namespace ChainBox;
 
 public class MainApp : FrameworkApp
 {

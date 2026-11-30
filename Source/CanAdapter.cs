@@ -1,17 +1,17 @@
 using System;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// CAN / CANopen adapter skeleton.
 /// Exposes key result fields as CAN messages or CANopen objects.
 /// </summary>
-public sealed class CanAdapter : IDisposable
+public sealed class CANAdapter : IDisposable
 {
     private readonly SensorState _state;
     // TODO: open SocketCAN or USB-CAN interface
 
-    public CanAdapter(SensorState state)
+    public CANAdapter(SensorState state)
     {
         _state = state;
         _state.Current.Status |= SensorResult.BitCanReady;

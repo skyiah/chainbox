@@ -3,7 +3,7 @@ using System.IO;
 using System.Runtime.InteropServices;
 using System.Text;
 
-namespace ChainSee;
+namespace ChainBox;
 
 public static class MediaUtility
 {

@@ -1,4 +1,4 @@
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// Protocol-agnostic sensor result model.

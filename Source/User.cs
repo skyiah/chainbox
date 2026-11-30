@@ -2,7 +2,7 @@
 using ChainFX.Data;
 using ChainFX.Web;
 
-namespace ChainSee;
+namespace ChainBox;
 
 public class User : DbEntity, IPrincipal
 {

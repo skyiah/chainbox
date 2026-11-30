@@ -1,6 +1,6 @@
 using System;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// Simple coordinator that wires the vision service and all protocol adapters
@@ -12,9 +12,8 @@ public sealed class ChainSeeHost : IDisposable
     public VisionService? Vision { get; private set; }
 
     public ModbusRtuAdapter? ModbusRtu { get; private set; }
-    public ModbusTcpAdapter? ModbusTcp { get; private set; }
-    public LoraTransparentAdapter? Lora { get; private set; }
-    public CanAdapter? Can { get; private set; }
+    public LoRaAdapter? Lora { get; private set; }
+    public CANAdapter? Can { get; private set; }
     public ZigbeeAdapter? Zigbee { get; private set; }
 
     public void Initialize(ChainSeeVlm vlm)
@@ -22,9 +21,8 @@ public sealed class ChainSeeHost : IDisposable
         Vision = new VisionService(vlm, State);
 
         ModbusRtu = new ModbusRtuAdapter(State);
-        ModbusTcp = new ModbusTcpAdapter(State);
-        Lora = new LoraTransparentAdapter(State);
-        Can = new CanAdapter(State);
+        Lora = new LoRaAdapter(State);
+        Can = new CANAdapter(State);
         Zigbee = new ZigbeeAdapter(State);
 
         // Optional: auto-push on change
@@ -39,7 +37,6 @@ public sealed class ChainSeeHost : IDisposable
     public void Dispose()
     {
         ModbusRtu?.Dispose();
-        ModbusTcp?.Dispose();
         Lora?.Dispose();
         Can?.Dispose();
         Zigbee?.Dispose();

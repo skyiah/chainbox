@@ -7,7 +7,7 @@ using static ChainFX.CryptoUtility;
 using static ChainFX.Data.Storage;
 using static ChainFX.Web.WebUtility;
 
-namespace ChainSee;
+namespace ChainBox;
 
 public static class MainUtility
 {
@@ -265,7 +265,7 @@ public static class MainUtility
 
         // set tickets token
         var arr = LoadLatest<PmTicket>(o.id, 0, 12);
-        var tickets = arr.ToJsonString();
+        var tickets = arr.Stringify();
         wc.SetCookie(nameof(tickets), tickets, maxage, domain);
     }
 

@@ -1,6 +1,6 @@
 using System;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// Modbus RTU slave adapter.

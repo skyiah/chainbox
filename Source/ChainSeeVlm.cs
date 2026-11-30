@@ -1,14 +1,9 @@
 using System;
-using System.Collections.Generic;
 using System.Linq;
-using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using LLama;
-using LLama.Common;
-using LLama.Native;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// In-process VLM wrapper for ChainSee sensor box.
@@ -16,29 +11,10 @@ namespace ChainSee;
 /// </summary>
 public sealed class ChainSeeVlm : IDisposable
 {
-    private readonly LLamaWeights _model;
-    private readonly LLamaContext _context;
-    private readonly MtmdWeights _mtmd;
-    private readonly InteractiveExecutor _executor;
     private bool _disposed;
 
     public ChainSeeVlm(string modelPath, string mmprojPath, int contextSize = 4096, int gpuLayers = 0)
     {
-        var modelParams = new ModelParams(modelPath)
-        {
-            ContextSize = (uint)contextSize,
-            GpuLayerCount = gpuLayers,
-            // Seed = 42
-        };
-
-        _model = LLamaWeights.LoadFromFile(modelParams);
-        _context = _model.CreateContext(modelParams);
-
-        var mtmdParams = MtmdContextParams.Default();
-        mtmdParams.UseGpu = gpuLayers > 0;
-        _mtmd = MtmdWeights.LoadFromFile(mmprojPath, _model, mtmdParams);
-
-        _executor = new InteractiveExecutor(_context, _mtmd);
     }
 
     /// <summary>
@@ -52,20 +28,8 @@ public sealed class ChainSeeVlm : IDisposable
         // _executor.Images.Clear();
         // _executor.Images.Add(imageBytes);
 
-        var inferenceParams = new InferenceParams
-        {
-            MaxTokens = maxTokens,
-            // Temperature = 0.1f,
-            AntiPrompts = new List<string> { "\n", "User:", "USER:", "<|im_end|>", "<|endoftext|>" }
-        };
 
-        var sb = new StringBuilder();
-        await foreach (var token in _executor.InferAsync(prompt, inferenceParams).WithCancellation(ct))
-        {
-            sb.Append(token);
-        }
-
-        return sb.ToString().Trim();
+        return null;
     }
 
     /// <summary>
@@ -119,9 +83,5 @@ public sealed class ChainSeeVlm : IDisposable
     {
         if (_disposed) return;
         _disposed = true;
-        // _executor.Dispose();
-        _mtmd.Dispose();
-        _context.Dispose();
-        _model.Dispose();
     }
 }

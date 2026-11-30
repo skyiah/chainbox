@@ -2,7 +2,7 @@
 using ChainFX;
 using ChainFX.Web;
 
-namespace ChainSee;
+namespace ChainBox;
 
 [UserAuthenticate]
 public class PubVarWork : WebWork

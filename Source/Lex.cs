@@ -1,7 +1,7 @@
 ﻿using ChainFX;
 using ChainFX.Data;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// 
 /// A tag associated to items..

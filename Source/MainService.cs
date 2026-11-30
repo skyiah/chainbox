@@ -4,7 +4,7 @@ using ChainFX;
 using ChainFX.Web;
 using static ChainFX.Data.Storage;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// The web root.
@@ -16,7 +16,7 @@ public class MainService : WebService
         //
         // pub
 
-        CreateWork<PubUserWork>("user");
+        // CreateWork<PubUserWork>("user");
     }
 
 

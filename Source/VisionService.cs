@@ -2,7 +2,7 @@ using System;
 using System.Threading;
 using System.Threading.Tasks;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// Runs constrained VLM queries and writes results into SensorState.

@@ -1,6 +1,6 @@
 using System;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// Shared state container. Protocol adapters and the vision service

@@ -1,17 +1,17 @@
 using System;
 
-namespace ChainSee;
+namespace ChainBox;
 
 /// <summary>
 /// LoRa transparent-mode adapter.
 /// Forwards raw result bytes or simple frames; no higher-level LoRa protocol.
 /// </summary>
-public sealed class LoraTransparentAdapter : IDisposable
+public sealed class LoRaAdapter : IDisposable
 {
     private readonly SensorState _state;
     // TODO: open serial/USB to LoRa radio module
 
-    public LoraTransparentAdapter(SensorState state)
+    public LoRaAdapter(SensorState state)
     {
         _state = state;
         _state.Current.Status |= SensorResult.BitLoraReady;

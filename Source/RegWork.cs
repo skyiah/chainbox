@@ -7,7 +7,7 @@ using static ChainFX.Data.DbEntity;
 using static ChainFX.Web.Modal;
 using static ChainFX.Data.Storage;
 
-namespace ChainSee;
+namespace ChainBox;
 
 public abstract class RegWork : WebWork
 {
